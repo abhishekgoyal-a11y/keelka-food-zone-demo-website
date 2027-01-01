@@ -1,0 +1,17 @@
+{
+  "name": "keelka-food-zone",
+  "private": true,
+  "type": "module",
+  "description": "Build-time only: the site itself is static and serves without npm.",
+  "scripts": {
+    "assets": "node scripts/build-assets.mjs",
+    "menu": "node scripts/build-menu.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.0.0",
+    "@fontsource-variable/baloo-2": "^6.0.0",
+    "esbuild": "^0.25.0",
+    "lucide-static": "^1.98.0",
+    "motion": "^15.1.0"
+  }
+}

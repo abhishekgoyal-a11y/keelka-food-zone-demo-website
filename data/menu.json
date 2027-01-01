@@ -1,0 +1,59 @@
+{
+  "source": "Hindi menu boards in the Google Maps photo, read 1 Jan 2027",
+  "toConfirm": [
+    "Prices set to null were hidden or unreadable in the photo",
+    "Two more rice plates at 40 are hidden behind a pan",
+    "The board gives no names for the thalis or the two plate sizes",
+    "Second dal chawal price (70) is faint"
+  ],
+  "sections": [
+    {
+      "id": "parathas",
+      "title": "Parathas",
+      "hindi": "पराठा",
+      "photo": { "file": "paratha", "alt": "Paratha with raita and sliced onion (illustrative photo)" },
+      "dishes": [
+        { "name": "Plain Paratha", "hindi": "प्लेन पराठा", "price": null },
+        { "name": "Aloo Paratha", "hindi": "आलू पराठा", "price": null, "note": "Potato" },
+        { "name": "Aloo Pyaz Paratha", "hindi": "आलू प्याज पराठा", "price": 30, "note": "Potato and onion" },
+        { "name": "Pyaz Paratha", "hindi": "प्याज पराठा", "price": 40, "note": "Onion" },
+        { "name": "Gobhi Paratha", "hindi": "गोभी पराठा", "price": 40, "note": "Cauliflower" },
+        { "name": "Paneer Paratha", "hindi": "पनीर पराठा", "price": 50, "note": "Fresh cottage cheese" },
+        { "name": "Mooli Paratha", "hindi": "मूली पराठा", "price": 40, "note": "Radish" },
+        { "name": "Mix Paratha", "hindi": "मिक्स पराठा", "price": 40, "note": "Mixed filling" },
+        { "name": "Missi Paratha", "hindi": "मिस्सी पराठा", "price": 40, "note": "Spiced gram flour" },
+        { "name": "Lachha Paratha", "hindi": "लच्छा पराठा", "price": null, "note": "Layered and flaky" }
+      ]
+    },
+    {
+      "id": "thalis",
+      "title": "Thalis",
+      "hindi": "थाली",
+      "photo": { "file": "thali", "alt": "Steel thali with roti and sabzi (illustrative photo)" },
+      "dishes": [
+        { "name": "Thali", "hindi": "थाली", "price": 60, "note": "5 roti, sabzi, dal, rice, raita, salad and pickle" },
+        { "name": "Thali with Paneer", "hindi": "थाली", "price": 70, "note": "5 roti, paneer, dal, rice, raita, salad and pickle" },
+        { "name": "Thali with Lachha Paratha", "hindi": "थाली", "price": 100, "note": "2 lachha parathas, paneer, dal, rice, raita, salad and pickle" }
+      ]
+    },
+    {
+      "id": "rice",
+      "title": "Rice plates",
+      "hindi": "चावल",
+      "photo": { "file": "rice-thali", "alt": "Rice with dal, curries and papad (illustrative photo)" },
+      "dishes": [
+        { "name": "Chole Chawal", "hindi": "छोले चावल", "price": 40, "upTo": 70, "note": "Chickpea curry with rice. Two plate sizes." },
+        { "name": "Dal Chawal", "hindi": "दाल चावल", "price": 40, "upTo": 70, "note": "Dal with rice. Two plate sizes." }
+      ]
+    },
+    {
+      "id": "kachori",
+      "title": "The speciality",
+      "hindi": "स्पेशल",
+      "photo": { "file": "kachori", "alt": "Freshly fried kachoris (illustrative photo)" },
+      "dishes": [
+        { "name": "Rajasthani Kachori", "hindi": "राजस्थानी कचौड़ी", "price": null, "note": "Crisp, stuffed and fried. It’s the special on the shop sign." }
+      ]
+    }
+  ]
+}
